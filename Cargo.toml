@@ -1,0 +1,21 @@
+[package]
+name = "laravel-maintenance-response"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.99"
+description = "A Tower maintenance response layer for Laravel Rust applications"
+license = "MIT"
+repository = "https://github.com/byteminus/laravel-maintenance-response"
+readme = "README.md"
+keywords = ["laravel", "tower", "middleware"]
+categories = ["web-programming::http-server"]
+
+[dependencies]
+axum = { version = "0.8", default-features = false }
+futures-util = { version = "0.3", default-features = false }
+tower-layer = "0.3"
+tower-service = "0.3"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt"] }
+tower = { version = "0.5", features = ["util"] }

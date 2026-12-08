@@ -1,0 +1,9 @@
+[package]
+name = "laravel-maintenance-example"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+laravel-rust = { version = "0.2", default-features = false }
+laravel-maintenance-response = { path = "../.." }
