@@ -10,7 +10,7 @@ Add the GitHub release to your Laravel Rust app's `Cargo.toml`:
 
 ```toml
 [dependencies]
-laravel-maintenance-response = { git = "https://github.com/byteminus/laravel-maintenance-response", tag = "v0.1.0" }
+laravel-maintenance-response = { git = "https://github.com/byteminus/laravel-maintenance-response", tag = "v1.0.0" }
 ```
 
 ## Register in Laravel Rust
@@ -69,3 +69,6 @@ let app: Router = Router::new()
 Run `cargo test` to exercise configuration bounds and HTTP responses.
 
 MIT licensed.
+
+
+See the package documentation for Laravel Rust integration. This release documents compatibility with the Laravel Rust 0.2 API.
